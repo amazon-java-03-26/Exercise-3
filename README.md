@@ -187,17 +187,6 @@ Tasks:
 
 ---
 
-## Tips
-
-- Run the app with the green play button in IntelliJ, or from the terminal: `./mvnw spring-boot:run`
-- You can test endpoints in the browser, with [Postman](https://www.postman.com/), or with `curl`:
-  ```bash
-  curl http://localhost:8080/robots
-  ```
-- If you see `{}` in the JSON response, your `Robot` class is missing getters
-- If the app fails to start, check that port 8080 is not already in use
-
----
 
 ## Bonus Challenges
 
